@@ -1,5 +1,5 @@
 Status, address, ABI:
-http://cdn.rawgit.com/ethereum/btcrelay/master/examples/relayContractStatus.html
+http://rawgit.com/ethereum/btcrelay/master/examples/relayContractStatus.html
 
 Public testnet & faucet:
 https://github.com/ConsenSys/ConsenSys.github.io/wiki/ConsenSys-public-testnet
@@ -11,7 +11,7 @@ Bitcoin-proof for creating Merkle proof:
 https://www.npmjs.com/package/bitcoin-proof
 
 Sample verifyTx eth_call:
-http://cdn.rawgit.com/ethereum/btcrelay/master/examples/sampleCall.html
+http://rawgit.com/ethereum/btcrelay/master/examples/sampleCall.html
 
 Sample Solidity contract to process Bitcoin transactions:
 https://github.com/ethereum/btcrelay/blob/master/examples/BitcoinProcessor.sol
